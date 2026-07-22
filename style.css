@@ -1,0 +1,417 @@
+/* ===== AgriConnect AI ===== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4fff4;
+    color:#333;
+    text-align:center;
+}
+
+/* Navigation */
+
+nav{
+    background:#2e7d32;
+    padding:18px;
+}
+
+nav h2{
+    color:white;
+    margin-bottom:10px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:12px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Hero Section */
+
+section{
+    padding:50px 20px;
+}
+
+h1{
+    font-size:42px;
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+h2{
+    color:#2e7d32;
+    margin-top:40px;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:18px;
+    line-height:30px;
+    margin:15px;
+}
+
+/* Buttons */
+
+button{
+    background:#2e7d32;
+    color:white;
+    padding:12px 28px;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+    margin:10px;
+}
+
+button:hover{
+    background:#1b5e20;
+    transform:scale(1.05);
+    transition:.3s;
+}
+
+/* Cards */
+
+.card{
+    width:85%;
+    max-width:700px;
+    margin:20px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    transition:.3s;
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:10px;
+}
+
+/* Forms */
+
+form{
+    width:90%;
+    max-width:450px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+input,
+select{
+    width:90%;
+    padding:12px;
+    margin:10px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+/* Footer */
+
+footer{
+    background:#1b5e20;
+    color:white;
+    padding:30px;
+    margin-top:50px;
+}
+
+footer p{
+    color:white;
+    margin:8px;
+}
+
+/* Animation */
+
+h1{
+    animation:fadeIn 2s;
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+}
+
+to{
+opacity:1;
+}
+
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+th{
+    background:#2e7d32;
+    color:white;
+    padding:12px;
+}
+
+td{
+    padding:10px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f2f2f2;
+}
+/* General */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7f2;
+}
+
+/* Hero Section */
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1600&q=80");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Feature Cards */
+
+.feature-card {
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.25);
+}
+
+.feature-card h4 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature-card h5 {
+    color: #198754;
+    font-weight: bold;
+}
+
+/* About Section */
+
+section p {
+    color: #555;
+}
+
+/* Navbar */
+
+.navbar-brand {
+    font-size: 1.5rem;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 40px;
+}
+
+/* Button */
+
+.btn-warning {
+    padding: 12px 30px;
+    font-weight: bold;
+    border-radius: 30px;
+}
+
+/* Responsive */
+
+@media (max-width:768px) {
+
+.hero h1{
+    font-size:2.2rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+}
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Body */
+body{
+    background:linear-gradient(to right,#e8f5e9,#f1f8e9);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+/* Navbar */
+nav{
+    background:#2e7d32;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    box-shadow:0 4px 10px rgba(0,0,0,.2);
+    flex-wrap:wrap;
+}
+
+nav h2{
+    font-size:28px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffd54f;
+}
+
+/* Section */
+section{
+    flex:1;
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+}
+
+section h1{
+    text-align:center;
+    color:#2e7d32;
+    margin-bottom:30px;
+    font-size:36px;
+}
+
+/* Card */
+.card{
+    background:#fff;
+    border-radius:15px;
+    padding:30px;
+    margin-bottom:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+/* Input */
+input[type="text"]{
+    width:100%;
+    padding:15px;
+    border:2px solid #81c784;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+input[type="text"]:focus{
+    border-color:#2e7d32;
+    box-shadow:0 0 8px rgba(46,125,50,.3);
+}
+
+/* Button */
+button{
+    background:#43a047;
+    color:white;
+    border:none;
+    padding:12px 30px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#2e7d32;
+    transform:scale(1.05);
+}
+
+/* AI Response */
+.card p{
+    font-size:17px;
+    color:#555;
+    line-height:1.8;
+}
+
+/* Footer */
+footer{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:auto;
+}
+
+footer p{
+    margin:5px 0;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+
+    section h1{
+        font-size:28px;
+    }
+
+    .card{
+        padding:20px;
+    }
+
+    button{
+        width:100%;
+    }
+
+}
